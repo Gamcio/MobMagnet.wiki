@@ -1,2 +1,2 @@
-### Help list:
+### Article listing:
 

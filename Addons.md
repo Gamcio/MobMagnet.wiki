@@ -3,17 +3,17 @@ First add plugin [MythicMob](https://www.spigotmc.org/resources/%E2%9A%94-mythic
 
 Sample:
 ```
-MythicMob_name:
+MythicMob_id:
   type: attribute_name
   max-value: double
 ```
 
 Edit file modData.yml\
-Line where write entity name write MythicMob name.
+Line where write entity name write MythicMob id.
 
 Example:
 ```
-SkeletonKing:
+SkeletonKing: <- MythicMob id
   type: GENERIC_MAX_HEALTH
   max-value: 100.0
 ```
